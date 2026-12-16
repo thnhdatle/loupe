@@ -7,7 +7,7 @@
 # (make docker); "prebuilt" copies the binary GoReleaser put in the build context.
 ARG BIN_SOURCE=build
 
-FROM --platform=$BUILDPLATFORM golang:1.27@sha256:f24164268fc1e741bbdc0066dbadcf1c8426c5a8489f0729c02c3905a53032fd AS compile
+FROM --platform=$BUILDPLATFORM golang:1.27@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb AS compile
 ARG TARGETOS
 ARG TARGETARCH
 ARG VERSION=dev
